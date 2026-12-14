@@ -1,0 +1,13 @@
+{
+  "best_lr_C": 10.0,
+  "best_svm_C": 10.0,
+  "classes": [
+    "ham",
+    "spam"
+  ],
+  "test_accuracy": {
+    "Logistic Regression": 0.9796650717703349,
+    "Linear SVM": 0.9856459330143541,
+    "Voting ensemble (bonus)": 0.9808612440191388
+  }
+}

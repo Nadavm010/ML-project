@@ -1,0 +1,10 @@
+{
+  "vocabulary_size": 6211,
+  "classes": [
+    "ham",
+    "spam"
+  ],
+  "random_state": 42,
+  "split": "70/15/15 stratified",
+  "feature_type": "TF-IDF"
+}
