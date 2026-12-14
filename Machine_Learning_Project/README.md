@@ -24,7 +24,8 @@ Project organized by data type (structure provided by the team repository):
 - `gui/`: Streamlit app with numerical, image (four model sets) and text tabs.
 - `results/`: metrics CSVs and plots for each experiment.
 - `models/`: saved models, preprocessors, scalers and mappings (organized by data type).
-- `reports/`: detailed step-by-step explanations (`WORK_LOG*.md`).
+- `reports/`: consolidated `final_report.md` / `final_report.docx` plus detailed step-by-step
+  explanations (`WORK_LOG*.md`).
 - `tests/`: placeholders for automated checks.
 
 ## Results summary
