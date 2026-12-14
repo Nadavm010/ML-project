@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "daisy",
+    "dandelion",
+    "rose",
+    "sunflower",
+    "tulip"
+  ],
+  "best_C": 0.0001,
+  "test_accuracy": 0.6898148148148148,
+  "best_svm_alpha": 3e-06,
+  "best_svm_C": 3e-06,
+  "svm_test_accuracy": 0.6219135802469136,
+  "enhanced": true
+}

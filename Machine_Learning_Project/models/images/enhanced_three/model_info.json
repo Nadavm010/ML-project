@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "dandelion",
+    "sunflower",
+    "tulip"
+  ],
+  "best_C": 0.0003,
+  "test_accuracy": 0.7884615384615384,
+  "best_svm_C": 0.0003,
+  "svm_test_accuracy": 0.7908653846153846,
+  "enhanced": true
+}

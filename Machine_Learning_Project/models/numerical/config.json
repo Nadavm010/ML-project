@@ -1,0 +1,29 @@
+{
+  "target": "selling_price",
+  "random_state": 42,
+  "split": "70% train / 15% validation / 15% test",
+  "numeric_columns": [
+    "year",
+    "km_driven",
+    "mileage",
+    "engine",
+    "max_power",
+    "seats",
+    "torque_nm",
+    "torque_rpm"
+  ],
+  "categorical_columns": [
+    "name",
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner",
+    "torque",
+    "mileage_unit",
+    "brand"
+  ],
+  "feature_count": 2190,
+  "train_rows": 4848,
+  "validation_rows": 1039,
+  "test_rows": 1039
+}

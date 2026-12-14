@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "daisy",
+    "dandelion",
+    "rose",
+    "sunflower",
+    "tulip"
+  ],
+  "best_C": 0.001,
+  "best_k": 7,
+  "knn_weights": "distance",
+  "knn_metric": "cosine",
+  "best_n_clusters": 8,
+  "test_accuracy": {
+    "Logistic Regression": 0.5108024691358025,
+    "KNN": 0.49228395061728397,
+    "K-Means": 0.3194444444444444
+  },
+  "test_silhouette": -0.006444256287068129
+}

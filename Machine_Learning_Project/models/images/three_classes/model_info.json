@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "rose",
+    "sunflower",
+    "tulip"
+  ],
+  "best_C": 0.0001,
+  "best_k": 21,
+  "knn_weights": "distance",
+  "knn_metric": "cosine",
+  "best_n_clusters": 6,
+  "test_accuracy": {
+    "Logistic Regression": 0.6303191489361702,
+    "KNN": 0.6382978723404256,
+    "K-Means": 0.5345744680851063
+  },
+  "test_silhouette": -0.013924865983426571
+}
